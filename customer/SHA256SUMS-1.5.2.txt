@@ -1,0 +1,2 @@
+e0de8e8f6082c1644adc570f84768c2f8cf98382a148c7568661b652bc7ec599  Aria-AI-Admin-Update-1.5.2.exe  authenticode=NotSigned
+64546d7303d9eb42e9e2cababbb774ce2087af5889eb0507a47eae7cdc1ff3c8  Aria-AI-Update-1.5.2.exe  authenticode=NotSigned
