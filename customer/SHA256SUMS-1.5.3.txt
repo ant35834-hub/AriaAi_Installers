@@ -1,0 +1,4 @@
+1291cc39eb279d2b15cfa98e4a02355f0af0797dfb58c27999469ed4cb6560cf  Aria-AI-Admin-Setup-1.5.3.exe  authenticode=NotSigned
+cd43f352abc17dfe32424b0f964cdd5d1f9ef107742e5bef6408f7c4581415bc  Aria-AI-Admin-Update-1.5.3.exe  authenticode=NotSigned
+93ad547cc2030c3ad0c1b6c53e0121160debbf3532220d90ea15abdd79e8c566  Aria-AI-Setup-1.5.3.exe  authenticode=NotSigned
+2c57178f8ad658a3887711062f7e3eb8def04cd46d09e9d887414e0352ba63fe  Aria-AI-Update-1.5.3.exe  authenticode=NotSigned

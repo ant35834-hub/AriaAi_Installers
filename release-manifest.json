@@ -1,0 +1,45 @@
+{
+    "schema":  1,
+    "version":  "1.5.3",
+    "tag":  "v1.5.3",
+    "pubDate":  "2026-12-05T20:34:21Z",
+    "notes":  "Aria AI v1.5.3: server worker-key route deployed with regression tests; shared worker credentials across parallel sub-agents; local sessions preserved after ambiguous device-auth failures.",
+    "signedAuthenticode":  false,
+    "target":  "windows-x86_64",
+    "repository":  "ant35834-hub/AriaAi_Installers",
+    "channels":  {
+                     "employee":  {
+                                      "installerFile":  "Aria-AI-Setup-1.5.3.exe",
+                                      "installerVersion":  "1.5.3",
+                                      "installerSha256":  "93ad547cc2030c3ad0c1b6c53e0121160debbf3532220d90ea15abdd79e8c566",
+                                      "installerSizeBytes":  500138139,
+                                      "updaterFile":  "Aria-AI-Update-1.5.3.exe",
+                                      "sigFile":  "Aria-AI-Update-1.5.3.exe.sig",
+                                      "sha256":  "2c57178f8ad658a3887711062f7e3eb8def04cd46d09e9d887414e0352ba63fe",
+                                      "sizeBytes":  3885177,
+                                      "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTll0SmtLWE1WQThFYW12RlM5M0dZeHAzcHhjR3c0UWc2RHNYYVZWRWloU3JnSWJKdWt2dzIrV3I5WWxMN1pUWHdPQ2MvbTcxcTFndjRlOS83VDZVMWJ0SGFad3JLSkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTAxMjQ1CWZpbGU6QXJpYSBBSV8xLjUuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MS41LjMKcHZtakVqd2g2T1NLa1pGa2pnQm9wVmtkM1FsbGdhQlo1RXFIVDUza1ZCbS91OTJvVHZRbFJ5ck1LYk5uS21sdEJhaVNPT2ZLTDUxaUl2UUFoQVpCQUE9PQo="
+                                  },
+                     "admin":  {
+                                   "installerFile":  "Aria-AI-Admin-Setup-1.5.3.exe",
+                                   "installerVersion":  "1.5.3",
+                                   "installerSha256":  "1291cc39eb279d2b15cfa98e4a02355f0af0797dfb58c27999469ed4cb6560cf",
+                                   "installerSizeBytes":  302093860,
+                                   "updaterFile":  "Aria-AI-Admin-Update-1.5.3.exe",
+                                   "sigFile":  "Aria-AI-Admin-Update-1.5.3.exe.sig",
+                                   "sha256":  "cd43f352abc17dfe32424b0f964cdd5d1f9ef107742e5bef6408f7c4581415bc",
+                                   "sizeBytes":  3909442,
+                                   "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTll0SmtLWE1WQStId3JTS3lpNkdMZlJ5WEFoZ0lXRWF5V0lndVVTNnEwZWYxYlBBTjRzeitEY1BPU3hQZEloeFU1MXVjc1c4M3Q0RmdjNnNlN3hiZkRlTWJiaEY0WHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTAxOTk3CWZpbGU6QXJpYSBBSSBBZG1pbl8xLjUuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MS41LjMKaHN4a0w1a2RXWnRoK1h4MVVsZjBYMVRCQXZmQjlUMDlvNzEwUjUydWtNWnVhY0NBeW42Z05VZmY0UmR1WTFiZHUxZnJ5OGI1TGZHVytiTVdaVzJSQWc9PQo="
+                               },
+                     "owner":  {
+                                   "installerFile":  "Aria-AI-Owner-Setup-1.5.3.exe",
+                                   "installerVersion":  "1.5.3",
+                                   "installerSha256":  "0262644f53eafc894b842c357151a79b1d1b85e12f3d6276b9857a37ddd49491",
+                                   "installerSizeBytes":  302103636,
+                                   "updaterFile":  "Aria-AI-Owner-Update-1.5.3.exe",
+                                   "sigFile":  "Aria-AI-Owner-Update-1.5.3.exe.sig",
+                                   "sha256":  "55fa5951879fa7244b15ca7ba27b8f1f17c219d8faf15e6deb8a10cef4102aed",
+                                   "sizeBytes":  3918737,
+                                   "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTll0SmtLWE1WQTVESnR0bitSL1IxYm1ZcWRpb3RKbW1vNTNubTNJZXNoZmZ4TmM5WllTa2JOSjBiRlQ5WXNSMElwUStKMlBQZ2FpKzRkK09UYUp1ZTd3a1hpckNjeXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTAyNzUzCWZpbGU6QXJpYSBBSSBPd25lcl8xLjUuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MS41LjMKa1B5Z2tFRWczQTZnNy9CNUdCL2JUdVFQQlRKTnVUMjJkQXE2Sm1ibWU3MGhLZlFMV3JFWnZjRThJeTczMVZNN1Z5ZzlUNC9COGk5TTRVWi8wZzFBQXc9PQo="
+                               }
+                 }
+}
